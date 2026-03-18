@@ -1,0 +1,8 @@
+{
+  "name": "VeriBuy - كاشف الأصالة",
+  "description": "تطبيق ذكي للكشف عن المنتجات الأصلية والمقلدة باستخدام الذكاء الاصطناعي المتقدم.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
